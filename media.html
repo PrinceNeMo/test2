@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Media &amp; News — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown">
+            <a href="branches.html" class="nav__dropdown-toggle">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html" class="active">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/pat1.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Our Thoughts</p>
+      <h1 class="page-hero__title">Media &amp; <span>Internal News</span></h1>
+      <p class="page-hero__desc">Industry insights, company updates, and stories from the world of South African logistics and mining.</p>
+    </div>
+  </section>
+
+  <section class="media-page">
+    <div class="media-page__inner">
+      <div class="media-tabs">
+        <button class="media-tab active">Blog Entries</button>
+        <button class="media-tab">Industry Thoughts</button>
+        <button class="media-tab">Internal News</button>
+      </div>
+
+      <!-- BLOG ENTRIES -->
+      <div class="media-panel active">
+        <div class="blog-grid">
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/ourser2.jpg" alt="Warehousing"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Warehousing</span><span class="blog-card__date">March 2025</span></div>
+              <h3 class="blog-card__title">Warehousing and Distribution Services: The Future of Bulk Storage</h3>
+              <p class="blog-card__excerpt">Modern warehousing solutions are transforming the way South African mines manage their supply chains. From real-time inventory to automated weighbridges, we explore what's changing — and why it matters for your operation.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_8754.jpg" alt="Transport"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Transport</span><span class="blog-card__date">February 2025</span></div>
+              <h3 class="blog-card__title">Rail vs Road: Choosing the Right Mode for Bulk Mineral Transport</h3>
+              <p class="blog-card__excerpt">A deep dive into the cost, time, and compliance factors that determine the optimal transport mode for your bulk mineral cargo in South Africa.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/IMG_6646.jpg" alt="Cross border"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Cross-Border</span><span class="blog-card__date">January 2025</span></div>
+              <h3 class="blog-card__title">Navigating SADC Cross-Border Logistics: Compliance Made Simple</h3>
+              <p class="blog-card__excerpt">How BML simplifies the complex regulatory landscape of cross-border cargo movement across southern Africa — from documentation to customs clearance.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_8530.jpg" alt="Port logistics"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Ports</span><span class="blog-card__date">December 2024</span></div>
+              <h3 class="blog-card__title">Coega vs Durban: Which Port Is Right for Your Bulk Cargo?</h3>
+              <p class="blog-card__excerpt">An analysis of South Africa's two busiest bulk export ports — and how to choose the most efficient option for your specific cargo and destination.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_8833.jpg" alt="Mining"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Mining</span><span class="blog-card__date">November 2024</span></div>
+              <h3 class="blog-card__title">Northern Cape Manganese Boom: What It Means for Logistics</h3>
+              <p class="blog-card__excerpt">The Northern Cape is experiencing record mineral output. We look at how the logistics sector is responding — and what mines need to know about transport capacity.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_8652.jpg" alt="Compliance"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Compliance</span><span class="blog-card__date">October 2024</span></div>
+              <h3 class="blog-card__title">Why ISO Certification Matters in South African Logistics</h3>
+              <p class="blog-card__excerpt">ISO certification isn't just a badge — it's a commitment to consistent quality. Here's how BML's ISO 9001 certification benefits our clients every day.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INDUSTRY THOUGHTS -->
+      <div class="media-panel">
+        <div style="margin-bottom:2.5rem">
+          <span class="section-label">Industry Insights</span>
+          <h2 class="section-title">Market Insight &amp; Topics <span>Close to Our Heart</span></h2>
+        </div>
+        <div class="blog-grid">
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_8709.jpg" alt="Industry"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Market Insight</span><span class="blog-card__date">March 2025</span></div>
+              <h3 class="blog-card__title">SA Mining Output: 2025 Outlook and Logistics Implications</h3>
+              <p class="blog-card__excerpt">What the latest production figures mean for logistics demand — and how BML is positioned to support the industry's growth trajectory.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/IMG_6665.jpg" alt="SADC"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">SADC</span><span class="blog-card__date">February 2025</span></div>
+              <h3 class="blog-card__title">The Growing Importance of SADC Trade Corridors</h3>
+              <p class="blog-card__excerpt">As intra-African trade grows, the SADC transport corridors are becoming critical infrastructure. Here's what it means for bulk logistics operators.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/pta2.jpg" alt="Green logistics"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Sustainability</span><span class="blog-card__date">January 2025</span></div>
+              <h3 class="blog-card__title">Green Logistics: The Future of Sustainable Bulk Transport</h3>
+              <p class="blog-card__excerpt">The global push for lower-carbon supply chains is reaching South Africa's mining sector. What does it mean for bulk mineral logistics?</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERNAL NEWS -->
+      <div class="media-panel">
+        <div style="margin-bottom:2.5rem">
+          <span class="section-label">Company Updates</span>
+          <h2 class="section-title">Internal News &amp; <span>Announcements</span></h2>
+        </div>
+        <div class="blog-grid">
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/ncheader.jpg" alt="NC Branch"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Branch News</span><span class="blog-card__date">March 2025</span></div>
+              <h3 class="blog-card__title">NC Branch Expands Bulk Storage Capacity by 40%</h3>
+              <p class="blog-card__excerpt">We're proud to announce significant infrastructure investment at our Northern Cape branch, adding 40% more bulk storage capacity to serve our growing client base in the region.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/ptahead1.jpg" alt="PTA"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Company News</span><span class="blog-card__date">February 2025</span></div>
+              <h3 class="blog-card__title">BML PTA Branch Achieves ISO 9001 Recertification</h3>
+              <p class="blog-card__excerpt">Our Pretoria hub has successfully recertified to ISO 9001:2015, reaffirming our commitment to quality management and operational excellence at our flagship facility.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+          <div class="blog-card fade-in">
+            <img class="blog-card__img" src="images/DSC_6222.jpg" alt="Award"/>
+            <div class="blog-card__body">
+              <div class="blog-card__meta"><span class="blog-card__tag">Awards</span><span class="blog-card__date">January 2025</span></div>
+              <h3 class="blog-card__title">BML Named Most Compliant Logistics Company of the Year</h3>
+              <p class="blog-card__excerpt">Blackmagic Logistics has been recognised as the most compliant logistics company in our sector, reflecting years of investment in safety, quality, and regulatory excellence.</p>
+              <a href="#" class="blog-card__link">Read more &#x2192;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Stay Informed</span>
+      <h2>Want to Stay Up to Date?</h2>
+      <p>Subscribe to our newsletter for the latest industry insights, company news, and logistics market updates delivered to your inbox.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Subscribe to Newsletter</a>
+        <a href="contact.html" class="btn btn-outline">Contact Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a><p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p><a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a></div>
+      <div class="footer-col"><h4 class="footer-col__title">Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="branches.html">Branches</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Resources</h4><ul><li><a href="media.html">Media &amp; News</a></li><li><a href="policies.html">Policies &amp; Notices</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Sister Brands</h4><ul><li><a href="#">Zen Freight</a></li><li><a href="#">Blackmagic Tech</a></li><li><a href="#">Blackmagic Compliance</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p><p>Part of the <a href="about.html">Blackmagic Group</a></p></div>
+  </footer>
+</body>
+</html>

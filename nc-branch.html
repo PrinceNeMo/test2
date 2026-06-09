@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NC Branch — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown open">
+            <a href="branches.html" class="nav__dropdown-toggle active">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html" class="active">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/ncheader.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Northern Cape — Kalagadi Manganese Mine</p>
+      <h1 class="page-hero__title">NC Branch — <span>Serving the Mining Heartland</span></h1>
+      <p class="page-hero__desc">Embedded at South Africa's most mineral-rich region, the NC Branch delivers mine-to-market logistics at scale.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="branches-page">
+    <div class="branch-content active" style="display:block">
+      <div class="branch-intro">
+        <div class="fade-in">
+          <span class="section-label">Northern Cape</span>
+          <h2 class="branch-intro__title">Deep in the <span style="color:var(--purple)">Manganese Belt</span></h2>
+          <div class="divider"></div>
+          <p class="branch-intro__text">Our Northern Cape branch operates at the <strong style="color:var(--white)">Kalagadi Manganese Mine</strong> — a proudly female-owned mining operation spanning 6,300 hectares in the John Taolo Gaetsewe District Municipality. This is one of the most mineralogically significant sites in South Africa.</p>
+          <p class="branch-intro__text">The mine features a <strong style="color:var(--white)">shaft complex and ore preparation plant</strong>, and BML is embedded in its logistics operations — handling Sintered Manganese, Lumpy Manganese, and Waste Manganese from the ore preparation process.</p>
+          <p class="branch-intro__text">Whether you operate in Kathu, Hotazel, Kuruman, or anywhere in the Northern Cape mining corridor, BML's NC Branch delivers the transport, storage, and logistics expertise your operation demands.</p>
+        </div>
+        <div class="fade-in">
+          <div style="background:linear-gradient(135deg,rgba(103,48,144,0.12) 0%,transparent 100%);border:1px solid rgba(103,48,144,0.25);border-radius:6px;padding:2rem">
+            <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.08em">Why the NC Branch?</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.7rem">
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Embedded at Kalagadi Manganese Mine</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> 6,300 hectares — female-owned mine</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Shaft complex &amp; ore preparation plant on-site</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Access to Sishen–Saldanha railway corridor</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Full Northern Cape &amp; Kalahari mining coverage</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;width:100%;justify-content:center">Contact NC Branch</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:4rem 3rem;border-top:1px solid var(--dark-border);border-bottom:1px solid var(--dark-border);margin:0 2rem 3rem;text-align:center">
+        <div>
+          <span style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">6,300</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">Hectares — Kalagadi Mine</span>
+        </div>
+        <div>
+          <span style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">3</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">Manganese Product Types</span>
+        </div>
+        <div>
+          <span style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">1</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">Female-Owned Mine Partner</span>
+        </div>
+      </div>
+
+      <!-- INFO CARDS -->
+      <div class="branch-info-grid">
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x26CF;</div>
+          <div class="branch-info-card__title">Minerals Handled</div>
+          <ul>
+            <li>Sintered Manganese</li>
+            <li>Lumpy Manganese</li>
+            <li>Waste Manganese</li>
+            <li>Iron ore</li>
+            <li>Magnetite &amp; Fluorspar</li>
+            <li>Niche bulk minerals</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F69B;</div>
+          <div class="branch-info-card__title">Logistics Services</div>
+          <ul>
+            <li>Mine-gate collection</li>
+            <li>Bulk road transport</li>
+            <li>Rail coordination (Sishen–Saldanha)</li>
+            <li>Ore preparation &amp; stockpiling</li>
+            <li>Port delivery (PE, Cape Town)</li>
+            <li>Intermediate bulk storage</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F4CD;</div>
+          <div class="branch-info-card__title">Service Area</div>
+          <ul>
+            <li>Kalagadi &amp; Kathu corridor</li>
+            <li>Hotazel &amp; Kuruman</li>
+            <li>Upington &amp; Springbok</li>
+            <li>John Taolo Gaetsewe District</li>
+            <li>Full Northern Cape coverage</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="branch-gallery">
+        <img src="images/ncheader.jpg" alt="NC Branch Northern Cape"/>
+        <img src="images/nc1.jpg" alt="NC Operations"/>
+        <img src="images/nc2.jpg" alt="NC Mine Site"/>
+        <img src="images/nc3.jpg" alt="NC Manganese"/>
+      </div>
+
+      <div style="margin-bottom:3rem">
+        <img src="images/nc4.jpg" alt="NC Branch" style="width:100%;height:300px;object-fit:cover;border-radius:6px"/>
+      </div>
+
+      <!-- KALAGADI SPOTLIGHT -->
+      <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-left:3px solid var(--purple);border-radius:6px;padding:2.5rem 3rem;margin:0 2rem 3rem" class="fade-in">
+        <h3 style="font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1rem">About Kalagadi Manganese Mine</h3>
+        <p style="color:var(--gray-2);line-height:1.8;margin-bottom:1rem">Located in the Kalahari Manganese Field in the John Taolo Gaetsewe District Municipality, Northern Cape, Kalagadi is a proudly female-owned operation that stands as one of South Africa's most significant manganese producers.</p>
+        <p style="color:var(--gray-2);line-height:1.8">The mine covers 6,300 hectares and includes a fully functional shaft complex with an ore preparation plant — processing Sintered Manganese, Lumpy Manganese, and Waste Manganese. BML is proud to be the trusted logistics partner for this operation.</p>
+      </div>
+
+      <!-- CTA -->
+      <div class="branch-cta fade-in">
+        <div>
+          <h3>Built for the Northern Cape. Built for Scale.</h3>
+          <p>The Northern Cape's mineral wealth deserves world-class logistics. BML's NC Branch gives you the infrastructure, expertise, and relationships to move your product from mine to market — reliably and cost-effectively.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+
+      <!-- OTHER BRANCHES -->
+      <div style="padding:3rem 2rem;border-top:1px solid var(--dark-border);margin-top:2rem">
+        <p style="text-align:center;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color);margin-bottom:2rem">Our Other Branches</p>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;max-width:700px;margin:0 auto">
+          <a href="pta-branch.html" style="display:block;background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-decoration:none;transition:border-color 0.3s ease" onmouseover="this.style.borderColor='var(--purple)'" onmouseout="this.style.borderColor='var(--dark-border)'">
+            <p style="font-weight:700;color:var(--white);margin-bottom:0.4rem">PTA Branch</p>
+            <p style="font-size:0.85rem;color:var(--gray-2)">Pretoria — BML's largest hub</p>
+          </a>
+          <a href="pe-branch.html" style="display:block;background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-decoration:none;transition:border-color 0.3s ease" onmouseover="this.style.borderColor='var(--purple)'" onmouseout="this.style.borderColor='var(--dark-border)'">
+            <p style="font-weight:700;color:var(--white);margin-bottom:0.4rem">PE Branch</p>
+            <p style="font-size:0.85rem;color:var(--gray-2)">Gqeberha — Port access &amp; bulk storage</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Ready to Work Together?</span>
+      <h2>From the Kalahari <span style="color:var(--purple)">to the Coast.</span></h2>
+      <p>Let BML's NC Branch connect your mine to the market — with the reliability, speed, and expertise only a dedicated on-site partner can deliver.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+        <a href="branches.html" class="btn btn-outline">All Branches</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+          <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo" style="height:48px;width:auto;"/>
+        </a>
+        <p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p>
+        <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="branches.html">Branches</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Branches</h4>
+        <ul>
+          <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+          <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+          <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Resources</h4>
+        <ul>
+          <li><a href="media.html">Media &amp; News</a></li>
+          <li><a href="policies.html">Policies &amp; Notices</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p>
+      <p>Part of the <a href="about.html">Blackmagic Group</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

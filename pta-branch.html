@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PTA Branch — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="divisions.html">Divisions</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown open">
+            <a href="branches.html" class="nav__dropdown-toggle active">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html" class="active">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/ptahead1.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Pretoria — Capital Park Intermodal Facility</p>
+      <h1 class="page-hero__title">PTA Branch — <span>The Heartbeat of BML</span></h1>
+      <p class="page-hero__desc">BML's largest hub. From road and rail to warehousing and cross-border logistics — this is where it all connects.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="branches-page">
+    <div class="branch-content active" style="display:block">
+      <div class="branch-intro">
+        <div class="fade-in">
+          <span class="section-label">Pretoria</span>
+          <h2 class="branch-intro__title">The Heartbeat of <span style="color:var(--purple)">BML Operations</span></h2>
+          <div class="divider"></div>
+          <p class="branch-intro__text">Our Pretoria branch is BML's largest and most comprehensive hub, operating out of the <strong style="color:var(--white)">Capital Park Intermodal Facility</strong>. With over 40,000m² of warehousing, road and rail coordination, and full cross-border logistics capability, this is the nerve centre of everything we do.</p>
+          <p class="branch-intro__text">Strategically located at the heart of South Africa's transport network, the PTA branch connects the country's industrial heartland to ports in Durban, Gqeberha, and Cape Town — and beyond, to Zimbabwe, Zambia, Botswana, and Maputo.</p>
+          <p class="branch-intro__text">We are ISO 14001, ISO 9001, and ISO 45001 certified — delivering environmental responsibility, quality management, and workplace safety across every operation.</p>
+        </div>
+        <div class="fade-in">
+          <div style="background:linear-gradient(135deg,rgba(103,48,144,0.12) 0%,transparent 100%);border:1px solid rgba(103,48,144,0.25);border-radius:6px;padding:2rem">
+            <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.08em">Why the PTA Branch?</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.7rem">
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> BML's largest and most equipped hub</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Capital Park Intermodal Facility — rail and road</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> 40,000m² of indoor warehousing capacity</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Cross-border to Zimbabwe, Zambia, Botswana &amp; Maputo</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> ISO 14001 · ISO 9001 · ISO 45001 Certified</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;width:100%;justify-content:center">Contact PTA Branch</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:4rem 3rem;border-top:1px solid var(--dark-border);border-bottom:1px solid var(--dark-border);margin:0 2rem 3rem;text-align:center">
+        <div>
+          <span class="stat-block__num" data-count="40000" data-suffix="m²" style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">40,000m²</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">Warehousing Capacity</span>
+        </div>
+        <div>
+          <span style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">3</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">ISO Certifications</span>
+        </div>
+        <div>
+          <span style="display:block;font-size:clamp(2.4rem,4vw,3.5rem);font-weight:800;color:var(--white);line-height:1;margin-bottom:0.5rem">4+</span>
+          <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color)">Cross-Border Destinations</span>
+        </div>
+      </div>
+
+      <!-- INFO CARDS -->
+      <div class="branch-info-grid">
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x26CF;</div>
+          <div class="branch-info-card__title">Commodities Handled</div>
+          <ul>
+            <li>Chrome ore &amp; Ferrochrome</li>
+            <li>Coal (all grades)</li>
+            <li>Manganese ore</li>
+            <li>Iron ore</li>
+            <li>Magnetite &amp; Fluorspar</li>
+            <li>Bulk minerals (mine-specific)</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F3ED;</div>
+          <div class="branch-info-card__title">On-Site Facilities</div>
+          <ul>
+            <li>40,000m² indoor warehouse</li>
+            <li>Large outdoor bulk storage yard</li>
+            <li>Intermodal rail access</li>
+            <li>Forklift &amp; crane operations</li>
+            <li>Digital weighbridge</li>
+            <li>24/7 monitored security</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F6A2;</div>
+          <div class="branch-info-card__title">Transport &amp; Coverage</div>
+          <ul>
+            <li>Road transport (tipper, flatbed)</li>
+            <li>Rail coordination (intermodal)</li>
+            <li>Gauteng, Limpopo, Mpumalanga</li>
+            <li>North West &amp; Free State</li>
+            <li>Ports: Durban, Gqeberha, Cape Town</li>
+            <li>Cross-border SADC logistics</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="branch-gallery">
+        <img src="images/ptahead1.jpg" alt="PTA Branch Pretoria"/>
+        <img src="images/pta2.jpg" alt="PTA Operations"/>
+        <img src="images/pta3.jpg" alt="PTA Warehouse"/>
+        <img src="images/pta4.jpg" alt="PTA Yard"/>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:3rem">
+        <img src="images/pta5.jpg" alt="PTA Branch" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+        <img src="images/pta7.jpg" alt="PTA Operations" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+        <img src="images/DSC_8652.jpg" alt="BML Operations" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+      </div>
+
+      <!-- ISO CERTIFICATIONS -->
+      <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:2.5rem 3rem;margin:0 2rem 3rem;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;text-align:center" class="fade-in">
+        <div>
+          <div style="font-size:2rem;color:var(--purple);margin-bottom:0.8rem">&#x2713;</div>
+          <p style="font-weight:700;color:var(--white);margin-bottom:0.3rem">ISO 14001</p>
+          <p style="font-size:0.85rem;color:var(--gray-2)">Environmental Management System</p>
+        </div>
+        <div>
+          <div style="font-size:2rem;color:var(--purple);margin-bottom:0.8rem">&#x2713;</div>
+          <p style="font-weight:700;color:var(--white);margin-bottom:0.3rem">ISO 9001</p>
+          <p style="font-size:0.85rem;color:var(--gray-2)">Quality Management System</p>
+        </div>
+        <div>
+          <div style="font-size:2rem;color:var(--purple);margin-bottom:0.8rem">&#x2713;</div>
+          <p style="font-weight:700;color:var(--white);margin-bottom:0.3rem">ISO 45001</p>
+          <p style="font-size:0.85rem;color:var(--gray-2)">Occupational Health &amp; Safety</p>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="branch-cta fade-in">
+        <div>
+          <h3>South Africa's Logistics Hub.</h3>
+          <p>The PTA Branch is the nerve centre of BML's nationwide operations. With Capital Park Intermodal Facility as our base, we move cargo faster, smarter, and more cost-effectively — across South Africa and into the continent.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+
+      <!-- OTHER BRANCHES -->
+      <div style="padding:3rem 2rem;border-top:1px solid var(--dark-border);margin-top:2rem">
+        <p style="text-align:center;font-size:0.8rem;text-transform:uppercase;letter-spacing:0.14em;color:var(--secondary-text-color);margin-bottom:2rem">Our Other Branches</p>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;max-width:700px;margin:0 auto">
+          <a href="pe-branch.html" style="display:block;background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-decoration:none;transition:border-color 0.3s ease" onmouseover="this.style.borderColor='var(--purple)'" onmouseout="this.style.borderColor='var(--dark-border)'">
+            <p style="font-weight:700;color:var(--white);margin-bottom:0.4rem">PE Branch</p>
+            <p style="font-size:0.85rem;color:var(--gray-2)">Gqeberha — Port access &amp; bulk storage</p>
+          </a>
+          <a href="nc-branch.html" style="display:block;background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-decoration:none;transition:border-color 0.3s ease" onmouseover="this.style.borderColor='var(--purple)'" onmouseout="this.style.borderColor='var(--dark-border)'">
+            <p style="font-weight:700;color:var(--white);margin-bottom:0.4rem">NC Branch</p>
+            <p style="font-size:0.85rem;color:var(--gray-2)">Northern Cape — Mining heartland</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Ready to Work Together?</span>
+      <h2>Built for Scale. <span style="color:var(--purple)">Built for Africa.</span></h2>
+      <p>Let the PTA Branch handle your logistics from mine gate to market — reliably, safely, and on time.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+        <a href="branches.html" class="btn btn-outline">All Branches</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+          <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo" style="height:48px;width:auto;"/>
+        </a>
+        <p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p>
+        <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="divisions.html">Divisions</a></li>
+          <li><a href="branches.html">Branches</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Branches</h4>
+        <ul>
+          <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+          <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+          <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Resources</h4>
+        <ul>
+          <li><a href="media.html">Media &amp; News</a></li>
+          <li><a href="policies.html">Policies &amp; Notices</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p>
+      <p>Part of the <a href="about.html">Blackmagic Group</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Branches — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown open">
+            <a href="branches.html" class="nav__dropdown-toggle active">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/DSC_8530.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Strategically Located</p>
+      <h1 class="page-hero__title">Our <span>Branches</span></h1>
+      <p class="page-hero__desc">Three strategic hubs across South Africa — each positioned to serve the country's key mining corridors and export routes.</p>
+    </div>
+  </section>
+
+  <section class="branches-page">
+    <div class="branches-tabs">
+      <button class="branch-tab active">PE Branch — Gqeberha</button>
+      <button class="branch-tab">PTA Branch — Pretoria</button>
+      <button class="branch-tab">NC Branch — Northern Cape</button>
+    </div>
+
+    <!-- ===== PE BRANCH ===== -->
+    <div class="branch-content active">
+      <img class="branch-hero-img" src="images/DSC_8709.jpg" alt="PE Branch Gqeberha"/>
+      <div class="branch-intro">
+        <div class="fade-in">
+          <span class="section-label">Gqeberha</span>
+          <h2 class="branch-intro__title">PE Branch — <span style="color:var(--purple)">Where Sea, Speed &amp; Storage Come Together</span></h2>
+          <div class="divider"></div>
+          <p class="branch-intro__text">Our Gqeberha branch is your strategic link between inland mining operations and the global export market. Positioned near the Coega and Ngqura ports, we specialise in moving and storing bulk materials that are ready for shipping — or fresh off the vessel.</p>
+          <p class="branch-intro__text">Whether you're a mining operation in the Northern or Eastern Cape, or an importer/exporter needing container space and port access, BML Gqeberha is built for you.</p>
+        </div>
+        <div class="fade-in">
+          <div style="background:linear-gradient(135deg,rgba(177,99,245,0.12) 0%,transparent 100%);border:1px solid rgba(177,99,245,0.25);border-radius:6px;padding:2rem">
+            <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.08em">Why Gqeberha Works For You</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.7rem">
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Direct access to two deep-sea ports</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Bulk cargo and container handling in one location</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Easy link to rail and road networks</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Daily coordination with port and shipping partners</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Quick turnaround on loading, stacking, and weighing</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;width:100%;justify-content:center">Contact PE Branch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="branch-info-grid">
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x26CF;</div>
+          <div class="branch-info-card__title">What We Handle</div>
+          <ul>
+            <li>Manganese, Chrome, Ferrochrome</li>
+            <li>Iron Ore</li>
+            <li>Coal (RB grades, Peas, Anthracite)</li>
+            <li>Fluorspar, Magnetite, Lithium</li>
+            <li>Coke and niche mining materials</li>
+            <li>Full container services (FOB)</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F3ED;</div>
+          <div class="branch-info-card__title">What's On Site</div>
+          <ul>
+            <li>Large outdoor cargo yard</li>
+            <li>Indoor storage (Underroof)</li>
+            <li>Digital weighbridge</li>
+            <li>On-site tipping, packing &amp; loading team</li>
+            <li>24/7 security</li>
+            <li>ISO-certified processes</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F6A2;</div>
+          <div class="branch-info-card__title">Port Access</div>
+          <ul>
+            <li>Coega IDZ (Deep-water port)</li>
+            <li>Ngqura Container Terminal</li>
+            <li>PE Harbour (Elizabeth Port)</li>
+            <li>Rail corridor access</li>
+            <li>Intermodal connections</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="branch-gallery">
+        <img src="images/DSC_8709.jpg" alt="PE Branch 1"/>
+        <img src="images/DSC_8754.jpg" alt="PE Branch 2"/>
+        <img src="images/DSC_8833.jpg" alt="PE Branch 3"/>
+        <img src="images/DSC_6222.jpg" alt="PE Branch 4"/>
+      </div>
+
+      <div class="branch-cta fade-in">
+        <div>
+          <h3>Built for Export. Ready to Grow.</h3>
+          <p>Gqeberha is more than a port stop — it's your launchpad for international trade. Whether you're looking to store goods before export, receive cargo for local distribution, or move minerals in bulk, our branch is here to streamline the process.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Learn More About the Branch</a>
+      </div>
+    </div>
+
+    <!-- ===== PTA BRANCH ===== -->
+    <div class="branch-content">
+      <img class="branch-hero-img" src="images/ptahead1.jpg" alt="PTA Branch Pretoria"/>
+      <div class="branch-intro">
+        <div class="fade-in">
+          <span class="section-label">Pretoria</span>
+          <h2 class="branch-intro__title">PTA Branch — <span style="color:var(--purple)">The Heartbeat of BML Operations</span></h2>
+          <div class="divider"></div>
+          <p class="branch-intro__text">Our Pretoria branch is BML's largest and most comprehensive hub, operating out of Pretoria's Intermodal Facility. From here, we coordinate the full spectrum of our logistics operations — road, rail, and warehousing — serving clients across Gauteng, Limpopo, and Mpumalanga.</p>
+          <p class="branch-intro__text">Strategically located at the heart of South Africa's transport network, the PTA branch connects the country's industrial heartland to ports in Durban, Gqeberha, and Cape Town.</p>
+        </div>
+        <div class="fade-in">
+          <div style="background:linear-gradient(135deg,rgba(177,99,245,0.12) 0%,transparent 100%);border:1px solid rgba(177,99,245,0.25);border-radius:6px;padding:2rem">
+            <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.08em">Why the PTA Branch?</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.7rem">
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> BML's largest and most equipped hub</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Pretoria Intermodal Facility — rail and road</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Central coordination for all branch operations</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Full-scale warehousing and distribution</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Direct access to Gauteng industrial clients</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;width:100%;justify-content:center">Contact PTA Branch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="branch-info-grid">
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F69A;</div>
+          <div class="branch-info-card__title">Transport Services</div>
+          <ul>
+            <li>Road transport (tipper, flatbed)</li>
+            <li>Rail coordination (intermodal)</li>
+            <li>Cross-border SADC logistics</li>
+            <li>Mine-to-market transport</li>
+            <li>Abnormal load management</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F3ED;</div>
+          <div class="branch-info-card__title">Warehousing</div>
+          <ul>
+            <li>Large indoor warehouse facility</li>
+            <li>Outdoor bulk storage yard</li>
+            <li>Inventory management system</li>
+            <li>Forklift and crane services</li>
+            <li>24/7 monitored facility</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F4CD;</div>
+          <div class="branch-info-card__title">Coverage Area</div>
+          <ul>
+            <li>Gauteng province</li>
+            <li>Limpopo mining region</li>
+            <li>Mpumalanga coal belt</li>
+            <li>North West</li>
+            <li>Free State &amp; beyond</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="branch-gallery">
+        <img src="images/ptahead1.jpg" alt="PTA Branch"/>
+        <img src="images/pta2.jpg" alt="PTA Operations"/>
+        <img src="images/pta3.jpg" alt="PTA Warehouse"/>
+        <img src="images/pta4.jpg" alt="PTA Yard"/>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:3rem">
+        <img src="images/pta5.jpg" alt="PTA" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+        <img src="images/pta7.jpg" alt="PTA" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+        <img src="images/DSC_8652.jpg" alt="PTA" style="width:100%;height:180px;object-fit:cover;border-radius:6px"/>
+      </div>
+
+      <div class="branch-cta fade-in">
+        <div>
+          <h3>South Africa's Logistics Hub.</h3>
+          <p>The PTA Branch is the nerve centre of BML's nationwide operations. With Pretoria's Intermodal Facility as our base, we move cargo faster, smarter, and more cost-effectively than anyone else in the region.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+
+    <!-- ===== NC BRANCH ===== -->
+    <div class="branch-content">
+      <img class="branch-hero-img" src="images/ncheader.jpg" alt="NC Branch Northern Cape"/>
+      <div class="branch-intro">
+        <div class="fade-in">
+          <span class="section-label">Northern Cape</span>
+          <h2 class="branch-intro__title">NC Branch — <span style="color:var(--purple)">Serving the Mining Heartland</span></h2>
+          <div class="divider"></div>
+          <p class="branch-intro__text">Our Northern Cape branch is located at the heart of South Africa's most mineral-rich region. The NC Branch serves the manganese, iron ore, and coal mines of the Northern Cape, providing transport and logistics solutions that connect the region's mineral wealth to the national and global market.</p>
+          <p class="branch-intro__text">Whether you operate in Kathu, Hotazel, Kuruman, or anywhere in the Northern Cape mining corridor, BML's NC Branch is equipped to handle your full logistics requirements.</p>
+        </div>
+        <div class="fade-in">
+          <div style="background:linear-gradient(135deg,rgba(177,99,245,0.12) 0%,transparent 100%);border:1px solid rgba(177,99,245,0.25);border-radius:6px;padding:2rem">
+            <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:1.5rem;text-transform:uppercase;letter-spacing:0.08em">Why the NC Branch?</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.7rem">
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Located in SA's most mineral-dense region</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Direct mine-gate collection capability</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Access to Sishen–Saldanha railway line</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Bulk storage at key points along the corridor</li>
+              <li style="display:flex;align-items:flex-start;gap:0.6rem;color:var(--gray-1);font-size:0.92rem"><span style="color:var(--purple);flex-shrink:0">&#x2192;</span> Specialist knowledge of Northern Cape mining</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;width:100%;justify-content:center">Contact NC Branch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="branch-info-grid">
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x26CF;</div>
+          <div class="branch-info-card__title">Minerals Handled</div>
+          <ul>
+            <li>Manganese ore</li>
+            <li>Iron ore</li>
+            <li>Coal</li>
+            <li>Ferrochrome</li>
+            <li>Magnetite</li>
+            <li>Niche bulk minerals</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F69B;</div>
+          <div class="branch-info-card__title">Logistics Services</div>
+          <ul>
+            <li>Mine-gate collection</li>
+            <li>Bulk road transport</li>
+            <li>Rail coordination</li>
+            <li>Intermediate stockpiling</li>
+            <li>Port delivery (PE, Cape Town)</li>
+          </ul>
+        </div>
+        <div class="branch-info-card fade-in">
+          <div class="branch-info-card__icon">&#x1F4CD;</div>
+          <div class="branch-info-card__title">Service Area</div>
+          <ul>
+            <li>Kathu &amp; Hotazel corridor</li>
+            <li>Kuruman &amp; surrounds</li>
+            <li>Upington &amp; Springbok</li>
+            <li>Sol Plaatje municipality</li>
+            <li>Full Northern Cape coverage</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="branch-gallery">
+        <img src="images/ncheader.jpg" alt="NC Branch"/>
+        <img src="images/nc1.jpg" alt="NC Operations 1"/>
+        <img src="images/nc2.jpg" alt="NC Operations 2"/>
+        <img src="images/nc3.jpg" alt="NC Operations 3"/>
+      </div>
+
+      <div style="margin-bottom:3rem">
+        <img src="images/nc4.jpg" alt="NC Branch" style="width:100%;height:300px;object-fit:cover;border-radius:6px"/>
+      </div>
+
+      <div class="branch-cta fade-in">
+        <div>
+          <h3>Built for Export. Ready to Grow.</h3>
+          <p>The Northern Cape's mineral wealth deserves world-class logistics. BML's NC Branch gives you the infrastructure, expertise, and relationships to move your product from mine to market — reliably and cost-effectively.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">All Three Branches. One Commitment.</span>
+      <h2>Nationwide Coverage. <span style="color:var(--purple)">Personal Service.</span></h2>
+      <p>Whether you're at the mine gate in the Northern Cape, the intermodal yard in Pretoria, or the port in Gqeberha — BML is there.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="sister-brands">
+    <div class="sister-brands__inner">
+      <p class="sister-brands__title">Our Sister Brands</p>
+      <div class="brands-row">
+        <div class="brand-item"><img src="images/ZEN .png" alt="Zen Freight"/><span class="brand-logo-text">Zen Freight</span></div>
+        <div class="brand-item"><span style="font-size:1.5rem">&#x26A1;</span><span class="brand-logo-text">Blackmagic Tech</span></div>
+        <div class="brand-item"><span style="font-size:1.5rem">&#x1F6E1;</span><span class="brand-logo-text">Blackmagic Compliance Group</span></div>
+      </div>
+    </div>
+  </section> -->
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a><p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p><a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a></div>
+      <div class="footer-col"><h4 class="footer-col__title">Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="branches.html">Branches</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Resources</h4><ul><li><a href="media.html">Media &amp; News</a></li><li><a href="policies.html">Policies &amp; Notices</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Sister Brands</h4><ul><li><a href="#">Zen Freight</a></li><li><a href="#">Blackmagic Tech</a></li><li><a href="#">Blackmagic Compliance</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p><p>Part of the <a href="about.html">Blackmagic Group</a></p></div>
+  </footer>
+</body>
+</html>

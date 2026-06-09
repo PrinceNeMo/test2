@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown">
+            <a href="branches.html" class="nav__dropdown-toggle">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav active">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/DSC_8833.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Get in Touch</p>
+      <h1 class="page-hero__title">Contact <span>BML</span></h1>
+      <p class="page-hero__desc">Whether you need a quote, want to discuss a logistics challenge, or simply want to know more about BML — our team is ready to help.</p>
+    </div>
+  </section>
+
+  <section class="contact-page">
+    <div class="contact-page__inner">
+      <div class="contact-info fade-in">
+        <h2 class="contact-info__title">Let's Talk Logistics</h2>
+        <p class="contact-info__text">Our experienced team is ready to design a logistics solution tailored to your operation. Get in touch with us today.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="contact-detail__icon">&#x1F4CD;</div>
+            <div>
+              <div class="contact-detail__label">Head Office</div>
+              <div class="contact-detail__value">492 Chevrolet Street,<br/>Markman Industrial, Gqeberha, South Africa</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">&#x1F4DE;</div>
+            <div>
+              <div class="contact-detail__label">Phone</div>
+              <div class="contact-detail__value"> 011 780 0600</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">&#x2709;</div>
+            <div>
+              <div class="contact-detail__label">Email</div>
+              <div class="contact-detail__value">info@blackmagic.co.za<br/>marketing@blackmagic.co.za</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">&#x1F552;</div>
+            <div>
+              <div class="contact-detail__label">Office Hours</div>
+              <div class="contact-detail__value">Monday – Friday: 07:00 – 17:00<br/>Saturday: 08:00 – 13:00</div>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--purple);font-weight:700;margin-bottom:1rem">Our Branches</h3>
+        <div class="contact-branches">
+          <div class="contact-branch">
+            <strong>PE Branch</strong> — Gqeberha (Port Elizabeth), Eastern Cape
+          </div>
+          <div class="contact-branch">
+            <strong>PTA Branch</strong> — Pretoria Intermodal Facility, Gauteng
+          </div>
+          <div class="contact-branch">
+            <strong>NC Branch</strong> — Northern Cape Mining Corridor
+          </div>
+          <div class="contact-branch">
+            <strong>Johannesburg</strong> — Ekurhuleni / Rand area
+          </div>
+          <div class="contact-branch">
+            <strong>Durban</strong> — KwaZulu-Natal Port
+          </div>
+         
+        </div>
+      </div>
+
+      <div class="contact-form fade-in">
+        <h3>Send Us a Message</h3>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" placeholder="John" required/>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" placeholder="Smith" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@company.co.za" required/>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+27 82 000 0000"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" placeholder="Your company name"/>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service">
+              <option value="">Select a service...</option>
+              <option>Sea Freight Logistics</option>
+              <option>Land Transport Logistics</option>
+              <option>Bulk Product Warehouse</option>
+              <option>FOB Logistics</option>
+              <option>Bulk Vessel Loading</option>
+              <option>Cross-Border Logistics</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="branch">Preferred Branch</label>
+            <select id="branch">
+              <option value="">Select a branch...</option>
+              <option>PE Branch — Gqeberha</option>
+              <option>PTA Branch — Pretoria</option>
+              <option>NC Branch — Northern Cape</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Describe your logistics requirements — cargo type, volume, origin/destination, timeline, etc." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:1rem">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map placeholder -->
+  <div style="background:var(--dark-card);border-top:1px solid var(--dark-border);border-bottom:1px solid var(--dark-border);padding:5rem 2rem;text-align:center">
+    <div style="max-width:var(--max-w);margin:0 auto">
+      <span class="section-label">Our Locations</span>
+      <h2 class="section-title" style="margin-bottom:1rem">We're Nationwide</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-top:3rem;max-width:900px;margin-left:auto;margin-right:auto">
+        <div style="background:var(--black);border:1px solid var(--dark-border);border-radius:6px;padding:2rem;text-align:center">
+          <div style="font-size:2rem;margin-bottom:0.8rem">&#x1F3ED;</div>
+          <strong style="display:block;color:var(--purple);font-size:0.9rem;margin-bottom:0.3rem">PE BRANCH</strong>
+          <span style="font-size:0.82rem;color:var(--gray-2)">Gqeberha, Eastern Cape</span>
+        </div>
+        <div style="background:var(--black);border:1px solid var(--dark-border);border-radius:6px;padding:2rem;text-align:center">
+          <div style="font-size:2rem;margin-bottom:0.8rem">&#x1F3DB;</div>
+          <strong style="display:block;color:var(--purple);font-size:0.9rem;margin-bottom:0.3rem">PTA BRANCH</strong>
+          <span style="font-size:0.82rem;color:var(--gray-2)">Pretoria, Gauteng</span>
+        </div>
+        <div style="background:var(--black);border:1px solid var(--dark-border);border-radius:6px;padding:2rem;text-align:center">
+          <div style="font-size:2rem;margin-bottom:0.8rem">&#x26CF;</div>
+          <strong style="display:block;color:var(--purple);font-size:0.9rem;margin-bottom:0.3rem">NC BRANCH</strong>
+          <span style="font-size:0.82rem;color:var(--gray-2)">Northern Cape</span>
+        </div>
+        <div style="background:var(--black);border:1px solid var(--dark-border);border-radius:6px;padding:2rem;text-align:center">
+          <div style="font-size:2rem;margin-bottom:0.8rem">&#x1F6A2;</div>
+          <strong style="display:block;color:var(--purple);font-size:0.9rem;margin-bottom:0.3rem">DURBAN</strong>
+          <span style="font-size:0.82rem;color:var(--gray-2)">KwaZulu-Natal</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ 
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a><p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p></div>
+      <div class="footer-col"><h4 class="footer-col__title">Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="branches.html">Branches</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Resources</h4><ul><li><a href="media.html">Media &amp; News</a></li><li><a href="policies.html">Policies &amp; Notices</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Sister Brands</h4><ul><li><a href="#">Zen Freight</a></li><li><a href="#">Blackmagic Tech</a></li><li><a href="#">Blackmagic Compliance</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p><p>Part of the <a href="about.html">Blackmagic Group</a></p></div>
+  </footer>
+</body>
+</html>

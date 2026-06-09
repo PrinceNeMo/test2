@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="divisions.html">Divisions</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li class="nav__has-dropdown">
+            <a href="branches.html" class="nav__dropdown-toggle">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/ourser2.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">What We Offer</p>
+      <h1 class="page-hero__title">Efficient Logistic Solutions for <span>Seamless Supply Chains</span></h1>
+      <p class="page-hero__desc">From bulk mineral transport to cross-border logistics — end-to-end solutions built for the mining and export industry.</p>
+    </div>
+  </section>
+
+  <div class="compliance-strip">
+    <div class="compliance-badge"><span>&#10003;</span> ISO Certified Operations</div>
+    <div class="compliance-badge"><span>&#10003;</span> Real-time Tracking</div>
+    <div class="compliance-badge"><span>&#10003;</span> Digital Weighbridge</div>
+    <div class="compliance-badge"><span>&#10003;</span> 24/7 Security</div>
+  </div>
+
+  <section class="services-page">
+    <div class="services-page__inner">
+      <aside class="services-sidebar">
+        <p class="services-sidebar__title">Our Services</p>
+        <div class="services-nav">
+          <button class="services-nav__item">Land Transport Logistics</button>
+          <button class="services-nav__item">Bulk Product Warehouse</button>
+          <button class="services-nav__item">FOB Logistics</button>
+          <button class="services-nav__item">Bulk Vessel Loading</button>
+
+        </div>
+        <div style="margin-top:3rem;padding:1.5rem;background:var(--dark-card);border:1px solid rgba(177,99,245,0.3);border-radius:6px">
+          <p style="font-size:0.85rem;color:var(--gray-2);line-height:1.6;margin-bottom:1rem">Need a custom logistics solution? Our team will design it for you.</p>
+          <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;width:100%;justify-content:center">Get a Quote</a>
+        </div>
+      </aside>
+
+      <main>
+       
+        <!-- Land Transport -->
+        <div class="service-detail" id="land-transport">
+          <img class="service-detail__image" src="images/DSC_8530.jpg" alt="Land Transport"/>
+          <span class="section-label">Land Transport</span>
+          <h1 class="service-detail__title">Land Transport Logistics</h1>
+          <div class="divider"></div>
+          <div class="service-detail__body">
+            <p>BML's Land Transport Logistics service provides reliable, cost-efficient road and rail transport solutions for bulk minerals and goods across South Africa and into neighbouring SADC countries.</p>
+            <p>Our fleet and rail partnerships allow us to move product directly from mine to port, mine to storage, or mine to processor — minimising delays, reducing handling, and ensuring product integrity throughout the journey.</p>
+            <p>We operate across all major mining corridors including the Northern Cape, Limpopo, Mpumalanga, and Free State — delivering to ports in Gqeberha, Durban, and Cape Town.</p>
+          </div>
+          <h3 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:1rem">Service Features</h3>
+          <div class="service-features">
+            <div class="service-feature-item">Mine-to-port transport</div>
+            <div class="service-feature-item">Road &amp; rail solutions</div>
+            <div class="service-feature-item">Cross-border SADC logistics</div>
+            <div class="service-feature-item">Fleet management &amp; tracking</div>
+            <div class="service-feature-item">Bulk tipper services</div>
+            <div class="service-feature-item">Intermodal solutions</div>
+            <div class="service-feature-item">Route optimisation</div>
+            <div class="service-feature-item">Hazmat certified drivers</div>
+          </div>
+        </div>
+
+        <!-- Bulk Warehouse -->
+        <div class="service-detail" id="bulk-warehouse">
+          <img class="service-detail__image" src="images/pta2.jpg" alt="Bulk Warehouse"/>
+          <span class="section-label">Warehousing</span>
+          <h1 class="service-detail__title">Bulk Product Warehouse</h1>
+          <div class="divider"></div>
+          <div class="service-detail__body">
+            <p>BML offers extensive bulk product warehousing at strategically located facilities near major ports and mining corridors. Our sites feature both large outdoor cargo yards and weather-protected indoor (underroof) storage.</p>
+            <p>Whether you need short-term staging before shipment or long-term storage solutions, our facilities are equipped to handle all types of dry bulk minerals and goods — with digital inventory management and full security coverage.</p>
+            <p>Our warehousing solutions include on-site weighbridges for accurate cargo tracking, tipping and packing services, and a dedicated team managing your inventory in real time.</p>
+          </div>
+          <h3 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:1rem">Service Features</h3>
+          <div class="service-features">
+            <div class="service-feature-item">Indoor (underroof) storage</div>
+            <div class="service-feature-item">Large outdoor cargo yard</div>
+            <div class="service-feature-item">Digital weighbridge</div>
+            <div class="service-feature-item">Real-time inventory updates</div>
+            <div class="service-feature-item">24/7 security</div>
+            <div class="service-feature-item">ISO-certified processes</div>
+            <div class="service-feature-item">Tipping &amp; packing services</div>
+            <div class="service-feature-item">On-site management team</div>
+          </div>
+        </div>
+
+        <!-- FOB Logistics -->
+        <div class="service-detail" id="fob">
+          <img class="service-detail__image" src="images/DSC_8754.jpg" alt="FOB Logistics"/>
+          <span class="section-label">FOB Services</span>
+          <h1 class="service-detail__title">FOB Logistics</h1>
+          <div class="divider"></div>
+          <div class="service-detail__body">
+            <p>Our Free-On-Board (FOB) Logistics service manages the complete process of getting your cargo from origin to vessel, ensuring all export documentation, compliance requirements, and port coordination are handled seamlessly.</p>
+            <p>BML acts as your FOB coordinator — managing the final mile of your export supply chain with precision. We coordinate with port authorities, shipping agents, and vessel operators to ensure your cargo is loaded safely, accurately, and on schedule.</p>
+            <p>Our FOB services are available at Gqeberha (Coega/Ngqura), Durban, and other South African ports based on your requirements.</p>
+          </div>
+          <h3 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:1rem">Service Features</h3>
+          <div class="service-features">
+            <div class="service-feature-item">Export documentation</div>
+            <div class="service-feature-item">Customs clearance</div>
+            <div class="service-feature-item">Port coordination</div>
+            <div class="service-feature-item">Vessel scheduling</div>
+            <div class="service-feature-item">Container stacking (open/closed top)</div>
+            <div class="service-feature-item">Pre-shipment inspection support</div>
+            <div class="service-feature-item">Compliance reporting</div>
+            <div class="service-feature-item">Multi-port capability</div>
+          </div>
+        </div>
+
+        <!-- Bulk Vessel Loading -->
+        <div class="service-detail" id="bulk-vessel">
+          <img class="service-detail__image" src="images/DSC_8833.jpg" alt="Bulk Vessel Loading"/>
+          <span class="section-label">Vessel Loading</span>
+          <h1 class="service-detail__title">Bulk Vessel Loading</h1>
+          <div class="divider"></div>
+          <div class="service-detail__body">
+            <p>BML's Bulk Vessel Loading service provides precision loading operations for bulk mineral exports. Our experienced team works directly on the quayside and vessel holds to ensure safe, efficient, and accurate loading every time.</p>
+            <p>We utilise advanced weighing technology to ensure cargo quantities are precisely measured and documented, minimising disputes and ensuring compliance with vessel specifications and international trade requirements.</p>
+            <p>From initial stockpile management through to final vessel hold documentation, our bulk vessel loading service gives you full confidence that your export cargo is handled to the highest standards.</p>
+          </div>
+          <h3 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:1rem">Service Features</h3>
+          <div class="service-features">
+            <div class="service-feature-item">Quayside loading management</div>
+            <div class="service-feature-item">Precision weighing &amp; measurement</div>
+            <div class="service-feature-item">Vessel hold documentation</div>
+            <div class="service-feature-item">Stockpile management</div>
+            <div class="service-feature-item">Real-time load tracking</div>
+            <div class="service-feature-item">Compliance certification</div>
+            <div class="service-feature-item">Multi-commodity capability</div>
+            <div class="service-feature-item">Shift-based operations</div>
+          </div>
+
+           <!-- Sea Freight -->
+        <div class="service-detail active" id="sea-freight">
+          <img class="service-detail__image" src="images/DSC_8709.jpg" alt="Sea Freight Logistics"/>
+          <span class="section-label">Sea Freight</span>
+          <h1 class="service-detail__title">Sea Freight Logistics</h1>
+          <div class="divider"></div>
+          <div class="service-detail__body">
+            <p>BML's Sea Freight Logistics service connects your bulk minerals and goods to global markets through strategic positioning near South Africa's major deep-sea ports, including Coega (Ngqura) and Durban.</p>
+            <p>We specialise in moving bulk materials that are ready for shipping — or fresh off the vessel. Whether you're exporting manganese, chrome, ferrochrome, iron ore, or coal, our team manages the entire process from mine gate to vessel hold.</p>
+            <p>Our port relationships and experienced team ensure quick turnaround times, accurate documentation, and full compliance with international shipping standards. We coordinate with shipping lines, port authorities, and customs officials on your behalf.</p>
+          </div>
+          <h3 style="font-size:0.9rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--purple);margin-bottom:1rem">Service Features</h3>
+          <div class="service-features">
+            <div class="service-feature-item">Direct port access (Coega, Durban, PE)</div>
+            <div class="service-feature-item">Bulk cargo handling &amp; loading</div>
+            <div class="service-feature-item">Container management (FOB)</div>
+            <div class="service-feature-item">Open &amp; closed top containers</div>
+            <div class="service-feature-item">Shipping documentation</div>
+            <div class="service-feature-item">Customs compliance support</div>
+            <div class="service-feature-item">Pre-shipment weighing</div>
+            <div class="service-feature-item">24/7 cargo monitoring</div>
+          </div>
+          <div style="margin-top:2.5rem;padding:2rem;background:var(--dark-card);border-radius:6px;border:1px solid var(--dark-border)">
+            <h3 style="font-size:1rem;font-weight:700;margin-bottom:0.8rem">Minerals We Handle</h3>
+            <p style="color:var(--gray-1);font-size:0.9rem;line-height:1.7">Manganese &bull; Chrome &bull; Ferrochrome &bull; Iron Ore &bull; Coal (RB grades, Peas, Anthracite) &bull; Fluorspar &bull; Magnetite &bull; Lithium &bull; Coke</p>
+          </div>
+        </div>
+
+
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Send Your Logistics Easily</span>
+      <h2>Ready to Move Your Cargo?</h2>
+      <p>Get in touch with our team to discuss your specific logistics requirements. We'll design a solution that fits your operation.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+        <a href="branches.html" class="btn btn-outline">Our Branches</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a>
+        <p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p>
+        <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a>
+      </div>
+      <div class="footer-col"><h4 class="footer-col__title">Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="divisions.html">Divisions</a></li><li><a href="branches.html">Branches</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Resources</h4><ul><li><a href="media.html">Media &amp; News</a></li><li><a href="policies.html">Policies &amp; Notices</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Sister Brands</h4><ul><li><a href="#">Zen Freight</a></li><li><a href="#">Blackmagic Tech</a></li><li><a href="#">Blackmagic Compliance</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p><p>Part of the <a href="about.html">Blackmagic Group</a></p></div>
+  </footer>
+</body>
+</html>

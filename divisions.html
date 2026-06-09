@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divisions — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="divisions.html" class="active">Divisions</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown">
+            <a href="branches.html" class="nav__dropdown-toggle">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/DSC_8652.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">The Blackmagic Group</p>
+      <h1 class="page-hero__title">Our <span>Divisions</span></h1>
+      <p class="page-hero__desc">A diverse portfolio of companies united under the Blackmagic Group — delivering excellence across logistics, technology, and compliance.</p>
+    </div>
+  </section>
+
+  <section class="divisions-page">
+    <div class="divisions-page__inner">
+      <div class="divisions-tabs">
+        <button class="division-tab active">Blackmagic Group</button>
+        <button class="division-tab">Blackmagic Logistics (BML)</button>
+        <button class="division-tab">Zen Freight</button>
+        <button class="division-tab">Blackmagic Tech</button>
+        <button class="division-tab">Blackmagic Compliance</button>
+      </div>
+
+      <!-- Blackmagic Group -->
+      <div class="division-content active">
+        <div class="division-content__grid">
+          <div class="fade-in">
+            <span class="section-label">Parent Company</span>
+            <h2 class="division-content__title">Blackmagic <span style="color:var(--purple)">Group</span></h2>
+            <div class="divider"></div>
+            <p class="division-content__text">The Blackmagic Group is a South African black economic empowerment company with a diverse range of operations, including infrastructure development, logistics, and mining services. Known for their commitment to quality and low-cost solutions, the Group focuses on identified high-growth economic sectors.</p>
+            <p class="division-content__text">Founded in 1996 as BLACKMAGiC Communications, the Group has grown organically over three decades into a multi-divisional enterprise that employs hundreds of South Africans and serves clients across the mining, manufacturing, and export sectors.</p>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem">
+              <a href="about.html" class="btn btn-primary">Our Full History</a>
+              <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+            </div>
+          </div>
+          <div class="fade-in">
+            <img src="images/DSC_8833.jpg" alt="Blackmagic Group" style="width:100%;height:380px;object-fit:cover;border-radius:6px;margin-bottom:1.5rem"/>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+              <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-align:center">
+                <span style="display:block;font-size:2rem;font-weight:800;color:var(--purple)">1996</span>
+                <span style="font-size:0.82rem;color:var(--gray-2)">Founded</span>
+              </div>
+              <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1.5rem;text-align:center">
+                <span style="display:block;font-size:2rem;font-weight:800;color:var(--purple)">100%</span>
+                <span style="font-size:0.82rem;color:var(--gray-2)">Black-Owned</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BML -->
+      <div class="division-content">
+        <div class="division-content__grid">
+          <div class="fade-in">
+            <span class="section-label">Core Division</span>
+            <h2 class="division-content__title">Blackmagic <span style="color:var(--purple)">Logistics</span></h2>
+            <div class="divider"></div>
+            <p class="division-content__text">BLACKMAGIC LOGISTICS (BML) — established in 2003 — is the Group's flagship logistics arm, providing comprehensive solutions to any transport and logistics requirements. Our strength lies in customised, innovative, professional, and cost-efficient service.</p>
+            <p class="division-content__text">Our business model integrates mining operations with transport of product directly to market. With branches in Gqeberha, Pretoria, and the Northern Cape, BML is positioned at every critical point in South Africa's mineral export supply chain.</p>
+            <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.6rem">
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> Sea Freight Logistics</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> Land Transport Logistics</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> Bulk Product Warehouse</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> FOB Logistics &amp; Vessel Loading</div>
+            </div>
+            <div style="margin-top:1.5rem">
+              <a href="services.html" class="btn btn-primary">View All Services</a>
+            </div>
+          </div>
+          <div class="fade-in">
+            <img src="images/ptahead1.jpg" alt="BML Logistics" style="width:100%;height:420px;object-fit:cover;border-radius:6px"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zen Freight -->
+      <div class="division-content">
+        <div class="division-content__grid">
+          <div class="fade-in">
+            <span class="section-label">Sister Company</span>
+            <h2 class="division-content__title">Zen <span style="color:var(--purple)">Freight</span></h2>
+            <div class="divider"></div>
+            <p class="division-content__text">Zen Freight is a key sister brand within the Blackmagic Group, specialising in complementary freight and logistics services that extend the Group's national and international reach.</p>
+            <p class="division-content__text">Working in close collaboration with BML, Zen Freight provides additional freight capacity, cross-border capabilities, and specialist cargo management services that allow the Group to offer truly comprehensive supply chain solutions to its clients.</p>
+            <div style="margin-top:1.5rem">
+              <a href="contact.html" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+          <div class="fade-in" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem">
+            <img src="images/ZEN .png" alt="Zen Freight" style="max-height:120px;width:auto;object-fit:contain"/>
+            <img src="images/DSC_8530.jpg" alt="Zen Freight Operations" style="width:100%;height:280px;object-fit:cover;border-radius:6px"/>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blackmagic Tech -->
+      <div class="division-content">
+        <div class="division-content__grid">
+          <div class="fade-in">
+            <span class="section-label">Technology Division</span>
+            <h2 class="division-content__title">Blackmagic <span style="color:var(--purple)">Tech</span></h2>
+            <div class="divider"></div>
+            <p class="division-content__text">Blackmagic Tech is the Group's technology division, driving digital innovation across the Group's operations. From logistics management systems to inventory tracking platforms, Blackmagic Tech ensures the Group stays ahead of the technology curve.</p>
+            <p class="division-content__text">The division develops and implements digital tools that give clients real-time visibility over their cargo, automate compliance reporting, and optimise route planning — creating a smarter, more efficient logistics experience.</p>
+            <div style="margin-top:1.5rem">
+              <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+            </div>
+          </div>
+          <div class="fade-in" style="display:flex;flex-direction:column;justify-content:center;gap:1.5rem">
+            <div style="background:var(--dark-card);border:1px solid rgba(177,99,245,0.3);border-radius:6px;padding:2rem">
+              <div style="font-size:2rem;margin-bottom:0.8rem">&#x1F4BB;</div>
+              <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:0.5rem">Logistics Software</h3>
+              <p style="font-size:0.88rem;color:var(--gray-2);line-height:1.6">Custom logistics management platforms tailored to the mining and export industry.</p>
+            </div>
+            <div style="background:var(--dark-card);border:1px solid rgba(177,99,245,0.3);border-radius:6px;padding:2rem">
+              <div style="font-size:2rem;margin-bottom:0.8rem">&#x1F4F1;</div>
+              <h3 style="font-size:1rem;font-weight:700;color:var(--purple);margin-bottom:0.5rem">Real-time Tracking</h3>
+              <p style="font-size:0.88rem;color:var(--gray-2);line-height:1.6">GPS tracking and real-time inventory management for complete cargo visibility.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compliance -->
+      <div class="division-content">
+        <div class="division-content__grid">
+          <div class="fade-in">
+            <span class="section-label">Compliance Division</span>
+            <h2 class="division-content__title">Blackmagic <span style="color:var(--purple)">Compliance Group</span></h2>
+            <div class="divider"></div>
+            <p class="division-content__text">The Blackmagic Compliance Group is the Group's dedicated compliance and regulatory advisory division. In an industry where regulatory requirements are constantly evolving, the Compliance Group ensures that BML and its clients always operate within the latest legal and industry frameworks.</p>
+            <p class="division-content__text">Services include ISO certification support, B-BBEE compliance advisory, environmental compliance, export documentation management, and regulatory training for logistics teams.</p>
+            <div style="display:flex;flex-direction:column;gap:0.6rem;margin-top:1.5rem">
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> ISO Certification Support</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> B-BBEE Compliance Advisory</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> Environmental Compliance</div>
+              <div style="display:flex;align-items:center;gap:0.8rem;color:var(--gray-1);font-size:0.9rem"><span style="color:var(--purple)">&#x2713;</span> Export Documentation</div>
+            </div>
+            <div style="margin-top:1.5rem">
+              <a href="policies.html" class="btn btn-primary">View Policies</a>
+            </div>
+          </div>
+          <div class="fade-in" style="display:flex;flex-direction:column;gap:1rem">
+            <img src="images/DSC_8652.jpg" alt="Compliance" style="width:100%;height:280px;object-fit:cover;border-radius:6px"/>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem">
+              <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1rem;text-align:center">
+                <span style="font-size:1.8rem;font-weight:800;color:var(--purple);display:block">ISO</span>
+                <span style="font-size:0.72rem;color:var(--gray-3)">Certified</span>
+              </div>
+              <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1rem;text-align:center">
+                <span style="font-size:1.8rem;font-weight:800;color:var(--purple);display:block">B-BBEE</span>
+                <span style="font-size:0.72rem;color:var(--gray-3)">Compliant</span>
+              </div>
+              <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:1rem;text-align:center">
+                <span style="font-size:1.8rem;font-weight:800;color:var(--purple);display:block">SARS</span>
+                <span style="font-size:0.72rem;color:var(--gray-3)">Registered</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Work With the Group</span>
+      <h2>The Full Blackmagic Advantage</h2>
+      <p>Access the combined expertise of BML, Zen Freight, Blackmagic Tech, and the Compliance Group — a complete logistics ecosystem built for South African mining and export.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sister-brands">
+    <div class="sister-brands__inner">
+      <p class="sister-brands__title">Our Sister Brands</p>
+      <div class="brands-row">
+        <div class="brand-item"><img src="images/ZEN .png" alt="Zen Freight"/><span class="brand-logo-text">Zen Freight</span></div>
+        <div class="brand-item"><span style="font-size:1.5rem">&#x26A1;</span><span class="brand-logo-text">Blackmagic Tech</span></div>
+        <div class="brand-item"><span style="font-size:1.5rem">&#x1F6E1;</span><span class="brand-logo-text">Blackmagic Compliance Group</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a><p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p><a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a></div>
+      <div class="footer-col"><h4 class="footer-col__title">Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="divisions.html">Divisions</a></li><li><a href="branches.html">Branches</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Resources</h4><ul><li><a href="media.html">Media &amp; News</a></li><li><a href="policies.html">Policies &amp; Notices</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4 class="footer-col__title">Sister Brands</h4><ul><li><a href="#">Zen Freight</a></li><li><a href="#">Blackmagic Tech</a></li><li><a href="#">Blackmagic Compliance</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p><p>Part of the <a href="about.html">Blackmagic Group</a></p></div>
+  </footer>
+</body>
+</html>

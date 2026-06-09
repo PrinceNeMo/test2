@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us — Blackmagic Logistics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Blackmagic Logistics">
+        <img src="images/bml-logo.svg" alt="BLACKMAGIC Logistics Logo"/>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="services.html">Services</a></li>
+          <li class="nav__has-dropdown">
+            <a href="branches.html" class="nav__dropdown-toggle">Branches <span class="nav__caret">&#9662;</span></a>
+            <ul class="nav__dropdown">
+              <li><a href="pta-branch.html">PTA — Pretoria</a></li>
+              <li><a href="pe-branch.html">PE — Gqeberha</a></li>
+              <li><a href="nc-branch.html">NC — Northern Cape</a></li>
+            </ul>
+          </li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="policies.html">Policies</a></li>
+          <li><a href="contact.html" class="btn-nav">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg" style="background-image: url('images/DSC_8652.jpg');"></div>
+    <div class="page-hero__content">
+      <p class="page-hero__eyebrow">Blackmagic Group</p>
+      <h1 class="page-hero__title">This Is <span>Us</span></h1>
+      <p class="page-hero__desc">A proudly black-owned enterprise built on vision, grown by impact, and driven by purpose across Southern Africa.</p>
+    </div>
+  </section>
+
+  <!-- SUB-NAV -->
+  <div class="about-page">
+    <div class="about-sub-nav">
+      <button class="about-sub-nav__item active">This Is Us</button>
+      <button class="about-sub-nav__item">Our Purpose</button>
+      <button class="about-sub-nav__item">Our Values</button>
+      
+      <button class="about-sub-nav__item">Our Leadership</button>
+      <button class="about-sub-nav__item">Our History</button>
+    </div>
+
+    <!-- THIS IS US -->
+    <div class="about-section-panel active">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-bottom:4rem" class="fade-in">
+        <div>
+          <span class="section-label">Blackmagic Group</span>
+          <h2 class="section-title" style="margin-bottom:1.5rem">Founded on Vision. <span>Grown by Impact.</span></h2>
+          <div class="divider"></div>
+          <p style="color:var(--gray-1);line-height:1.8;margin-bottom:1rem">Blackmagic Group is a South African black economic empowerment company with a diverse range of operations, including infrastructure development, logistics, and mining services. We are known for our commitment to quality, low-cost solutions, and focus on identified high-growth economic sectors.</p>
+          <p style="color:var(--gray-1);line-height:1.8;margin-bottom:1rem">BLACKMAGIC LOGISTICS (BML) provides comprehensive solutions to any transport and logistics requirements. Our strength lies in customised, innovative, professional and cost-efficient service.</p>
+          <p style="color:var(--gray-1);line-height:1.8">Our business model integrates mining operations with transport of product directly to market. We can design, innovate, or tailor solutions according to specific client or market requirements.</p>
+          <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+            <a href="contact.html" class="btn btn-primary">Work With Us</a>
+            <a href="services.html" class="btn btn-outline">Our Services</a>
+          </div>
+        </div>
+        <div>
+          <img src="images/IMG_6790-2.jpg" alt="BML" style="width:100%;height:420px;object-fit:cover;border-radius:6px"/>
+        </div>
+      </div>
+      <div class="stats-bar" style="border-radius:6px;margin-bottom:0">
+        <div class="stats-bar__inner">
+          <div class="stat-block"><span class="stat-block__num" data-count="30" data-suffix="+">30+</span><span class="stat-block__label">Years of Legacy</span></div>
+          <div class="stat-block"><span class="stat-block__num" data-count="100" data-suffix="%">100%</span><span class="stat-block__label">Black-Owned</span></div>
+          <div class="stat-block"><span class="stat-block__num" data-count="4" data-suffix="+">4+</span><span class="stat-block__label">Business Divisions</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OUR PURPOSE -->
+    <div class="about-section-panel">
+      <span class="section-label">Our Purpose</span>
+      <h2 class="section-title" style="margin-bottom:1.5rem">Why We <span>Exist</span></h2>
+      <div class="divider"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3rem;align-items:center">
+        <div>
+          <p style="color:var(--gray-1);line-height:1.9;margin-bottom:1.5rem;font-size:1.05rem">"To be the most trusted, compliant, and innovative logistics partner in southern Africa — connecting South Africa's mineral wealth to global markets while creating lasting value for our clients, communities, and country."</p>
+          <p style="color:var(--gray-2);line-height:1.8">We exist to bridge the gap between South Africa's rich mineral resources and the global market — doing so with integrity, precision, and a deep commitment to black economic empowerment and transformation.</p>
+          <p style="color:var(--gray-2);line-height:1.8;margin-top:1rem">Every ton we move, every container we stack, and every border we cross represents our commitment to driving growth in the South African economy.</p>
+        </div>
+        <img src="images/DSC_6222.jpg" alt="Purpose" style="width:100%;height:380px;object-fit:cover;border-radius:6px"/>
+      </div>
+    </div>
+
+    <!-- OUR VALUES -->
+    <div class="about-section-panel">
+      <span class="section-label">Our Values</span>
+      <h2 class="section-title" style="margin-bottom:0.5rem">What We <span>Stand For</span></h2>
+      <p class="section-sub" style="margin-bottom:3rem">The principles that guide every decision we make and every load we move.</p>
+      <div class="values-grid">
+        <div class="value-card fade-in">
+          <!-- <div class="value-card__icon">&#x1F3AF;</div> -->
+          <div class="value-card__title">Safety First</div>
+          <p class="value-card__text">We operate with complete transparency and honesty in all our client relati onships, contracts, and operations.</p>
+        </div>
+        <div class="value-card fade-in">
+          <!-- <div class="value-card__icon">&#x26A1;</div> -->
+          <div class="value-card__title">Pioneering</div>
+          <p class="value-card__text">We set and maintain the highest standards of service delivery, compliance, and operational performance.</p>
+        </div>
+        <div class="value-card fade-in">
+          <!-- <div class="value-card__icon">&#x1F91D;</div> -->
+          <div class="value-card__title">integrity</div>
+          <p class="value-card__text">We build lasting relationships based on mutual trust, shared goals, and long-term value creation.</p>
+        </div>
+        <div class="value-card fade-in">
+          <!-- <div class="value-card__icon">&#x1F331;</div> -->
+          <div class="value-card__title">Excellence</div>
+          <p class="value-card__text">We continuously seek smarter, more efficient ways to solve logistics challenges for our clients.</p>
+        </div>
+        <div class="value-card fade-in">
+          <!-- <div class="value-card__icon">&#x1F1FF;&#x1F1E6;</div> -->
+          <div class="value-card__title">Sustainability</div>
+          <p class="value-card__text">As a proudly black-owned enterprise, we are committed to meaningful economic transformation and empowerment.</p>
+        </div>
+       
+      </div>
+    </div>
+
+    <!-- OUR STRATEGY -->
+    <!-- <div class="about-section-panel">
+      <span class="section-label">Our Strategy</span>
+      <h2 class="section-title" style="margin-bottom:0.5rem">Our Growth <span>Strategy</span></h2>
+      <p class="section-sub" style="margin-bottom:3rem">How we plan to continue leading South Africa's logistics sector.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem">
+        <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:2.5rem" class="fade-in">
+          <div style="font-size:2rem;margin-bottom:1rem">&#x1F4CD;</div>
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.8rem;color:var(--purple)">Geographic Expansion</h3>
+          <p style="color:var(--gray-1);font-size:0.92rem;line-height:1.7">Grow our branch network across additional mining and export hubs in South Africa and the SADC region, ensuring proximity to our clients' operations.</p>
+        </div>
+        <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:2.5rem" class="fade-in">
+          <div style="font-size:2rem;margin-bottom:1rem">&#x1F4BB;</div>
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.8rem;color:var(--purple)">Digital Innovation</h3>
+          <p style="color:var(--gray-1);font-size:0.92rem;line-height:1.7">Invest in digital tracking, weighbridge integration, and real-time inventory management systems to give clients full visibility over their cargo.</p>
+        </div>
+        <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:2.5rem" class="fade-in">
+          <div style="font-size:2rem;margin-bottom:1rem">&#x1F91D;</div>
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.8rem;color:var(--purple)">Strategic Partnerships</h3>
+          <p style="color:var(--gray-1);font-size:0.92rem;line-height:1.7">Build deeper relationships with mines, ports, rail operators, and shipping lines to create fully integrated supply chain solutions.</p>
+        </div>
+        <div style="background:var(--dark-card);border:1px solid var(--dark-border);border-radius:6px;padding:2.5rem" class="fade-in">
+          <div style="font-size:2rem;margin-bottom:1rem">&#x1F33F;</div>
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.8rem;color:var(--purple)">Sustainability</h3>
+          <p style="color:var(--gray-1);font-size:0.92rem;line-height:1.7">Transition towards greener logistics practices including fuel-efficient fleets, reduced emissions, and sustainable warehouse operations.</p>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- LEADERSHIP -->
+    <div class="about-section-panel">
+      <span class="section-label">Our Leadership</span>
+      <h2 class="section-title" style="margin-bottom:0.5rem">Meet the <span>Team</span></h2>
+      <p class="section-sub" style="margin-bottom:3rem">The people driving BML's vision forward every day.</p>
+      <div class="leadership-grid">
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/mrp2.jpg" alt="CEO"/>
+          <div class="leader-card__name">Mr Paul Phume</div>
+          <div class="leader-card__role">Chief Executive Officer</div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/mon.jpg" alt="COO"/>
+          <div class="leader-card__name"> Mrs Monique Alfonso</div>
+          <div class="leader-card__role">Chief Operations Officer</div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/edwin.jpg" alt="Finance"/>
+          <div class="leader-card__name">Mr Edwin Sibanda</div>
+          <div class="leader-card__role">Chief Financial Officer</div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/mrrand.jpg" alt="Logistics"/>
+          <div class="leader-card__name">Mr Randy Mashatula</div>
+          <div class="leader-card__role">Cheif Business Development</div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/DSCF1179.jpg" alt="Logistics"/>
+          <div class="leader-card__name">Mrs Geronica Waters </div>
+          <div class="leader-card__role">Head of Corporate Affairs</div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/presh.jpg" alt="Logistics"/>
+          <div class="leader-card__name">Miss Precious Sibeko </div>
+          <div class="leader-card__role">Head of Human Resources </div>
+        </div>
+        <div class="leader-card fade-in">
+          <img src="images/Excoteam/craig.jpg" alt="Logistics"/>
+          <div class="leader-card__name"> Craig Toonas</div>
+          <div class="leader-card__role">Managing Director of BMT and BMI</div>
+        </div>
+        <!-- <div class="leader-card fade-in">
+          <img src="images/DSC_6222.jpg" alt="Logistics"/>
+          <div class="leader-card__name">Mrs Yandiswa Biyana </div>
+          <div class="leader-card__role">BLACKMAGIC LOGISTICS General Manager </div>
+        </div> -->
+      </div>
+    </div>
+
+    <!-- HISTORY -->
+    <div class="about-section-panel">
+      <span class="section-label">Our History</span>
+      <h2 class="section-title" style="margin-bottom:0.5rem">Three Decades of <span>Blackmagic</span></h2>
+      <p class="section-sub" style="margin-bottom:4rem">From events company to one of South Africa's most trusted logistics and services groups.</p>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">July 1996</div>
+          <div class="timeline-event">BLACKMAGiC Communications Founded</div>
+          <p class="timeline-desc">BLACKMAGiC started as an events company that quickly grew to provide full marketing and communications services, crafting a reputation as a trend leader and innovator in the medium-sized marketing agency space in South Africa.</p>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">July 2001</div>
+          <div class="timeline-event">Magic People Recruitment &amp; Motor Holdings</div>
+          <p class="timeline-desc">BLACKMAGiC Motor Holding (Pty) Ltd was established as an investment arm focusing on premium motor retail, including Ducati Motor Bikes, BMW Sandton, and Daytona Luxury Cars. Magic People Recruitment was also launched to support workforce solutions.</p>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">August 2003</div>
+          <div class="timeline-event">BLACKMAGiC Logistics Established</div>
+          <p class="timeline-desc">BLACKMAGIC LOGISTICS was founded to provide comprehensive solutions to transport and logistics requirements. Our business model integrates mining operations with transport of product directly to market.</p>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">July 2006</div>
+          <div class="timeline-event">BLACKMAGiC Consulting Formed</div>
+          <p class="timeline-desc">BLACKMAGiC Consulting was formed to identify consulting opportunities in high-growth sectors, offering project management, due diligence, feasibility studies, and proposal development services.</p>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">July 2009</div>
+          <div class="timeline-event">Expansion &amp; Infrastructure Growth</div>
+          <p class="timeline-desc">BLACKMAGiC Consulting expanded its involvement in infrastructure development. Ducati South Africa opened its second outlet in Cape Town, adding to the existing Sandton dealership.</p>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-year">2013 — Present</div>
+          <div class="timeline-event">Strategic Realignment &amp; Logistics Leadership</div>
+          <p class="timeline-desc">Following business realignment, Ducati dealerships were sold. BML deepened its focus on bulk mineral logistics, warehouse operations, and export services — growing into a nationally recognised, ISO-certified logistics leader.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- <section class="cta-section">
+    <div class="cta-section__inner fade-in">
+      <span class="section-label">Join Our Story</span>
+      <h2>Ready to Partner with BML?</h2>
+      <p>Let's build something great together. Our team is ready to tailor a logistics solution that fits your exact needs.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        <a href="services.html" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section> -->
+
+
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span>BML</span><small>Blackmagic Logistics</small></a>
+        <p>A proudly black-owned South African logistics company moving minerals, storing goods, and connecting cargo to the world since 2003.</p>
+        <a href="contact.html" class="btn btn-primary" style="font-size:0.85rem;padding:0.6rem 1.5rem">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <!-- <li><a href="divisions.html">Divisions</a></li> -->
+          <li><a href="branches.html">Branches</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Resources</h4>
+        <ul>
+          <li><a href="media.html">Media &amp; News</a></li>
+          <li><a href="policies.html">Policies &amp; Notices</a></li>
+          <li><a href="policies.html">Certificates</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Sister Brands</h4>
+        <ul>
+          <li><a href="#">Zen Freight</a></li>
+          <li><a href="#">Blackmagic Tech</a></li>
+          <li><a href="#">Blackmagic Compliance</a></li>
+          <li><a href="#">Blackmagic Group</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Blackmagic Logistics (Pty) Ltd. All rights reserved.</p>
+      <p>Part of the <a href="about.html">Blackmagic Group</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
